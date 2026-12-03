@@ -1,0 +1,2 @@
+# teamggcm
+초짜
